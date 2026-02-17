@@ -1,0 +1,25 @@
+Eixo 1 – Integração com Ágil e práticas de UX
+
+As práticas de UX são inseridas no processo ágil de forma parcial, geralmente concentradas antes ou após os ciclos de desenvolvimento. Ainda há dificuldade em manter o design integrado de forma contínua ao longo das sprints.
+Existe espaço para atuação contínua do design, mas ele depende muito da maturidade do time e da priorização do projeto. Em momentos de pressão por entrega, o design tende a ser reduzido a ajustes pontuais.
+As decisões de design são discutidas com a equipe de desenvolvimento principalmente em momentos de refinamento e review. No entanto, nem sempre essas discussões resultam em mudanças efetivas quando há limitações técnicas ou prazos rígidos.
+Os achados de pesquisa com usuários são utilizados como insumos para o projeto, mas nem sempre são valorizados no mesmo nível que métricas técnicas ou dados quantitativos.
+
+Eixo 2 – Testes com usuários, validação e sensibilidade
+Os testes com usuários são realizados de forma pontual, geralmente com protótipos ou versões já implementadas. Há iteração com base nos resultados, mas ela nem sempre ocorre no ritmo ideal.
+Já houve situações em que soluções propostas pela IA precisaram ser revistas por falta de empatia ou sensibilidade ao contexto real de uso, principalmente quando a lógica automatizada não considerava exceções humanas.
+A empatia no sistema existe em alguns fluxos, especialmente aqueles desenhados com base em relatos diretos de usuários. No entanto, essa empatia não é homogênea em toda a interface.
+
+Eixo 3 – Inteligência Artificial no processo de design
+A IA tem auxiliado em atividades exploratórias, como geração de alternativas ou análise de padrões, mas também pode atrapalhar quando suas sugestões são aceitas sem reflexão crítica.
+O time tenta lidar com decisões automatizadas que interferem na experiência do usuário por meio de revisões manuais e testes adicionais, mas nem sempre há autonomia para questionar essas decisões.
+Considero fundamental que a IA explique suas decisões para os usuários. Esse tema já foi discutido no projeto, mas ainda não foi plenamente implementado.
+
+Eixo 4 – Posicionamento do design no time e impactos organizacionais
+O papel do design ainda oscila entre estratégico e secundário, dependendo do momento do projeto e do tipo de demanda.
+Parte do time compreende o valor do design centrado no usuário, mas essa compreensão não é homogênea entre todas as áreas.
+Existe alguma abertura para contestar decisões da IA com base em princípios de UX, mas essa contestação nem sempre é incorporada nas decisões finais.
+
+Eixo 5 – Ética, inclusão e reflexão crítica
+Há espaços pontuais para discutir ética e inclusão, geralmente motivados por problemas ou riscos identificados durante o uso do sistema.
+A IA tende a reduzir a escuta ativa quando passa a substituir o contato direto com usuários reais, o que exige cuidado para não afastar o design da experiência humana.

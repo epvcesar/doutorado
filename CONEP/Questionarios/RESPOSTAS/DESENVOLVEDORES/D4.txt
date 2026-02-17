@@ -1,0 +1,21 @@
+Eixo 1 – Papel do usuário e integração com métodos ágeis
+Para mim, o usuário final é a principal fonte de evidência de qualidade do sistema. Muitos problemas só se tornam visíveis quando o sistema é utilizado em condições reais, fora dos cenários previstos nos testes técnicos.
+Os feedbacks dos usuários normalmente são considerados após a entrega, quando surgem relatos de erro, dificuldade de uso ou comportamento inesperado. Durante a sprint, o contato com usuários ainda é limitado.
+Esses feedbacks impactam decisões técnicas principalmente quando indicam risco de erro, confusão ou impacto operacional. Em alguns casos, no entanto, eles são tratados como problemas de menor prioridade se não afetam diretamente a funcionalidade.
+O modelo de sprint ajuda a planejar ciclos de teste, mas não favorece a escuta contínua do usuário. Muitas validações acontecem tarde, quando o custo de correção já é alto.
+Integrar práticas de design centrado no usuário em um ambiente ágil com IA é desafiador porque a IA pode apresentar comportamentos emergentes difíceis de prever e validar apenas com casos de teste tradicionais.
+
+Eixo 2 – Prática técnica, dados e decisões automatizadas
+Requisitos não funcionais como usabilidade, acessibilidade e segurança do paciente são críticos do ponto de vista de qualidade, mas ainda recebem menos atenção do que testes funcionais e de desempenho.
+Já houve desenvolvimento baseado em dados e métricas sem validação com usuários reais. Em testes, essas soluções pareciam corretas, mas em uso real geraram erros de interpretação e uso inadequado.
+Os aprendizados sobre o comportamento da IA costumam surgir a partir de falhas, incidentes ou comportamentos inesperados observados em produção. Essa documentação existe, mas é fragmentada e pouco sistematizada.
+
+Eixo 3 – Inteligência Artificial e autonomia
+Já presenciei decisões automatizadas da IA que passaram em todos os testes técnicos, mas falharam no contexto real por não considerar exceções ou situações sensíveis.
+A presença da IA muda significativamente a rotina de testes, exigindo monitoramento contínuo e criação de cenários não determinísticos, o que aumenta a complexidade do trabalho.
+Existe o risco de a IA enfraquecer o papel do time se os testes se limitarem a validar o funcionamento do algoritmo, sem questionar a adequação das decisões para o usuário final.
+
+Eixo 4 – Colaboração com design e governança ética
+A colaboração com design é fundamental quando surgem problemas de usabilidade ou risco de erro do usuário. Nesses casos, o diálogo é essencial para ajustar fluxos e interfaces.
+Há pouco espaço estruturado para discutir impactos éticos, mas essas discussões surgem quando falhas da IA podem causar danos reais ou comprometer a confiança no sistema.
+A equipe técnica tem voz para questionar decisões automatizadas quando identifica riscos nos testes, mas nem sempre essas preocupações são priorizadas diante de prazos e demandas de entrega.

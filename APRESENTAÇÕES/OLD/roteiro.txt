@@ -1,0 +1,71 @@
+Enhanced Conference Presentation Script (with References)
+1. Introduction (1 min)
+“Good morning/afternoon. My name is [Your Name], and I’m here to present our work titled ‘A Framework for Agile and UX Integration in Healthcare Software Development: A Kanban Approach.’
+This study addresses the growing need to merge usability and agility in the development of healthcare systems — an area where patient safety and software design quality are deeply intertwined.”
+
+2. Motivation and Context (1–2 min)
+Healthcare information systems (HIS) are increasingly used by professionals to support diagnosis, clinical decisions, and administrative workflows [(Woldemariam & Jimma, 2023)].
+
+However, usability problems in HIS and Clinical Decision Support Systems (CDSS) have been linked to user frustration, workflow inefficiencies, and even medical errors [(Ghorayeb et al., 2023); (Koppel et al., 2005)].
+
+Research shows that poor usability can decrease cognitive performance and increase adverse events [(Farrahi et al., 2019); (Khajouei & Jaspers, 2010)].
+
+Agile Software Development (ASD) has become a common strategy to increase productivity and adaptability [(State of Agile Report, 2023)], but it often lacks structured usability practices [(Salah et al., 2014)].
+
+“Our work attempts to bridge this gap by integrating User-Centered Design (UCD) principles into an Agile environment, using Kanban as the process backbone.”
+
+3. Research Goal (30 sec)
+“This study aimed to investigate whether a multi-board Kanban approach could improve the integration of UCD practices into Agile development, specifically within the design and implementation of an electronic appointment module in a Brazilian military hospital.”
+
+We addressed 7 known integration challenges identified by [(Salah et al., 2014)] — such as lack of design time, poor prioritization, documentation issues, and weak designer-developer collaboration.
+
+4. Methodology (1–2 min)
+Case study conducted during the development of a real-world hospital system called SANDRA.
+
+Inspired by the framework of [(Schön et al., 2016)], we created separate Kanban boards for UX and development tasks, increasing transparency and task orchestration.
+
+We conducted semi-structured interviews with 10 team members, including designers, developers, and project managers.
+
+The data were analyzed qualitatively, following ethical research protocols (informed consent, anonymized data).
+
+5. Key Findings (3–4 min)
+Organize by research questions:
+
+RQ1 – Time for Design Planning:
+
+UCD tasks were scheduled ahead of coding activities, improving communication and reducing misunderstanding of user needs [(E3)].
+
+RQ2 – Task Fragmentation & Prioritization:
+
+Design activities were broken down into smaller tasks and managed through independent backlogs, enhancing workflow clarity [(E8)].
+
+RQ4 – Developer-Designer Collaboration:
+
+Cross-functional collaboration improved through joint meetings and clearer handoffs between boards, as also recommended by [(Da Silva et al., 2012)].
+
+RQ5 – Usability Testing:
+
+The structure of Kanban supported better test planning and flow of UX metrics, increasing test coverage and traceability [(E4, E6, E9)].
+
+RQ6 – Design Workload:
+
+The separation of responsibilities allowed teams to scale, and a permanent design team was eventually formed [(E4, E6)].
+
+RQ7 – Documentation:
+
+The process led to the creation of detailed documentation including personas, contexts of use, and refined user stories [(E9)], reducing rework and improving code quality.
+
+As one developer (E6) noted:
+“Although we added more design tasks, the effort was offset by improved requirement clarity and reduced bugs — leading to faster and more stable releases.”
+
+6. Conclusion (1 min)
+“Our results show that the integration of UCD into ASD using a multi-Kanban approach enhances usability outcomes, accelerates development, and fosters better cross-functional collaboration.
+This contributes practical insights to the field of user-centered agile development and builds upon frameworks proposed by authors like [(Schön et al., 2016)] and [(Sy, 2007)].”
+
+7. Future Directions (30 sec)
+Investigate how artificial intelligence and machine learning could support usability processes in agile environments.
+
+Explore how remote and hybrid work models affect collaboration between design and development teams in healthcare software.
+
+8. Closing (30 sec)
+“Thank you for your time and attention. I look forward to your questions and discussions about how we can further improve agile and user-centered software development in critical domains like healthcare.”

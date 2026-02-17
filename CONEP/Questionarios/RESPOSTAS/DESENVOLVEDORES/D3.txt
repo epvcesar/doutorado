@@ -1,0 +1,21 @@
+Eixo 1 – Papel do usuário e integração com métodos ágeis
+Vejo o usuário como um elemento central para orientar o desenvolvimento, mas reconheço que ele ainda é pouco integrado de forma contínua no processo ágil.
+Os feedbacks são considerados principalmente em reviews e retrospectivas, mas raramente influenciam o planejamento inicial das sprints.
+Os feedbacks impactam decisões técnicas quando evidenciam riscos reais de uso ou impacto direto no trabalho do usuário. Em alguns casos, no entanto, eles são descartados por decisões estratégicas já consolidadas.
+O modelo de sprint pode favorecer a escuta do usuário, mas isso exige intencionalidade. Sem essa preocupação explícita, o usuário acaba ficando em segundo plano.
+Integrar práticas de DCU em um ambiente com IA é difícil porque a IA tende a simplificar decisões complexas que, na prática, são profundamente humanas.
+
+Eixo 2 – Prática técnica, dados e decisões automatizadas
+Requisitos não funcionais são reconhecidos como importantes, mas ainda tratados como responsabilidade secundária. Falta uma cultura mais forte de usabilidade no time técnico.
+Já desenvolvemos soluções orientadas por dados sem validação com usuários, o que gerou frustração quando percebemos que o comportamento real não seguia os padrões esperados.
+Os aprendizados sobre a IA são pouco sistematizados. Muitas decisões ficam concentradas em poucas pessoas, o que dificulta o compartilhamento de conhecimento.
+
+Eixo 3 – Inteligência Artificial e autonomia
+Já presenciei situações em que a IA tomou decisões inadequadas por não compreender o contexto social ou organizacional do uso.
+A IA influencia a autonomia do time ao criar uma sensação de que “o sistema já sabe o que fazer”, o que pode reduzir o senso de responsabilidade humana.
+Vejo um risco claro de enfraquecimento do papel do time se a IA for tratada como autoridade e não como ferramenta de apoio.
+
+Eixo 4 – Colaboração com design e governança ética
+A relação com design é colaborativa, mas ainda marcada por negociações constantes. Nem sempre há consenso sobre prioridades.
+As discussões éticas existem, mas costumam surgir apenas quando há conflito ou problema explícito.
+A equipe técnica tem alguma voz nas decisões automatizadas, mas ainda carece de maior participação nas definições estratégicas envolvendo IA.

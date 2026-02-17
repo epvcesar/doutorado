@@ -1,0 +1,21 @@
+Eixo 1 – Papel do usuário e integração com métodos ágeis
+O usuário final é importante para validar se o que foi entregue realmente funciona no contexto real, mas ele não participa diretamente do processo de desenvolvimento na maior parte do tempo. O contato costuma ser indireto.
+Os feedbacks dos usuários entram principalmente após a entrega, por meio de tickets ou relatos de uso. Durante o ciclo da sprint, eles aparecem mais como exceção do que como regra.
+Os feedbacks impactam decisões técnicas quando revelam falhas claras de uso ou erros críticos. Em situações mais subjetivas, como percepção de experiência, eles nem sempre são priorizados.
+O modelo de sprint ajuda na organização do trabalho, mas não garante envolvimento do usuário. Quando há prazos apertados, o foco fica restrito à entrega funcional.
+Integrar design centrado no usuário com IA é desafiador porque muitas decisões passam a ser justificadas por métricas e não pela experiência humana, o que dificulta o diálogo com usuários.
+
+Eixo 2 – Prática técnica, dados e decisões automatizadas
+Requisitos não funcionais são discutidos, mas geralmente de forma superficial. Segurança recebe mais atenção do que usabilidade ou acessibilidade.
+Já desenvolvemos funcionalidades baseadas em dados históricos e padrões de uso sem validação direta com usuários. Em alguns casos, o resultado foi funcional, mas pouco intuitivo.
+O comportamento da IA é documentado principalmente no código e em descrições técnicas. Não há um processo formal para registrar aprendizados de forma mais ampla.
+
+Eixo 3 – Inteligência Artificial e autonomia
+Já observei decisões da IA que não faziam sentido no contexto real, principalmente em cenários atípicos. O time precisou ajustar parâmetros ou impor limites manuais.
+A IA muda a rotina do time ao exigir monitoramento constante. O trabalho deixa de ser apenas construir funcionalidades e passa a incluir supervisão do sistema.
+Existe o risco de o time se tornar dependente da IA se não houver questionamento contínuo sobre suas decisões.
+
+Eixo 4 – Colaboração com design e governança ética
+A colaboração com design existe, mas nem sempre é equilibrada. Em decisões críticas, o aspecto técnico costuma prevalecer.
+Discussões éticas acontecem, mas de forma informal. Não há rituais específicos para esse tipo de reflexão.
+A equipe técnica consegue opinar sobre decisões automatizadas, mas nem sempre tem autonomia para barrar soluções baseadas em IA.

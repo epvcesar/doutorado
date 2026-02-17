@@ -1,0 +1,21 @@
+Eixo 1 – Papel do usuário e integração com métodos ágeis
+O usuário final é uma referência essencial para validar se o sistema realmente resolve o problema para o qual foi concebido. No entanto, na prática, ele ainda aparece mais como uma fonte de feedback pontual do que como um participante contínuo do processo de desenvolvimento.
+Os feedbacks costumam ser considerados principalmente nos momentos de review e refinamento de backlog. Em alguns casos, eles também aparecem de forma indireta, por meio de chamados de suporte ou relatos de uso capturados após a entrega.
+Em muitos casos, os feedbacks dos usuários impactam diretamente decisões técnicas, especialmente quando estão relacionados a usabilidade, fluxo ou erros recorrentes. No entanto, já houve situações em que esses feedbacks foram ignorados por restrições técnicas, prazos ou decisões estratégicas previamente tomadas.
+O modelo atual de sprint favorece parcialmente a escuta do usuário, mas isso depende muito da maturidade do time. Quando há pressão por entrega, o envolvimento do usuário tende a ser reduzido ou postergado.
+Os maiores desafios para integrar práticas de design centrado no usuário em um ambiente ágil com IA estão na velocidade das decisões automatizadas, na confiança excessiva nos dados e na dificuldade de traduzir necessidades humanas em regras algorítmicas claras.
+
+Eixo 2 – Prática técnica, dados e decisões automatizadas
+Requisitos não funcionais como usabilidade e acessibilidade são reconhecidos como importantes, mas ainda competem com requisitos funcionais mais visíveis. Muitas vezes, são tratados como ajustes posteriores e não como critérios centrais desde o início.
+Já houve desenvolvimento de funcionalidades baseadas exclusivamente em dados e padrões de uso sem validação direta com usuários reais. Em alguns casos, isso gerou retrabalho quando ficou claro que o comportamento real não correspondia às hipóteses baseadas apenas em dados.
+Os aprendizados sobre o comportamento da IA são documentados de forma limitada, geralmente em anotações técnicas, issues ou comentários em código. Falta um repositório estruturado que consolide esses aprendizados de forma acessível ao time.
+
+Eixo 3 – Inteligência Artificial e autonomia
+Já presenciei decisões automatizadas que contrariavam o contexto real de uso, principalmente em situações sensíveis ou excepcionais. Nesses casos, o time precisou intervir manualmente e ajustar regras ou limitar a autonomia da IA.
+A presença da IA influencia a rotina da equipe técnica ao introduzir uma camada adicional de complexidade. O time passa a atuar não apenas como desenvolvedor, mas também como supervisor e avaliador contínuo das decisões automatizadas.
+Existe o risco de a IA enfraquecer o papel do time se suas decisões forem aceitas sem questionamento. Quando isso ocorre, o senso crítico pode ser reduzido e problemas passam a ser percebidos apenas quando já causaram impacto ao usuário.
+
+Eixo 4 – Colaboração com design e governança ética
+A relação entre design e desenvolvimento é colaborativa, mas ainda apresenta assimetrias. Em geral, o desenvolvimento tende a assumir a decisão final quando há conflitos entre viabilidade técnica e propostas de design.
+Há algum espaço para discutir impactos éticos da tecnologia, mas essas discussões ainda são pontuais e pouco formalizadas. Normalmente surgem quando ocorre algum problema ou questionamento externo.
+A equipe técnica tem voz nas decisões automatizadas propostas pela IA, especialmente quando há riscos técnicos ou operacionais evidentes. No entanto, nem sempre essa voz se traduz em mudanças efetivas quando há pressão por inovação ou eficiência.

@@ -1,0 +1,31 @@
+IEEE
+(("All Metadata":usability) OR ("All Metadata":heuristics) OR ("All Metadata":UX) OR ("All Metadata":UCD) OR ("All Metadata":Software Engineering)) AND ("All Metadata":medical error)
+
+ACM
+(usability or heuristics or ux or UCD or "Software Engineering") and "medical error"
+
+
+
+IEEE
+TODOS 443 - ("All Metadata":error) AND ("All Metadata":prescription OR "All Metadata":medication)
+
+
+PUBMED
+TODOS 7.000 - ("medication" or "prescription") and "error" 
+72 - ("medication" or "prescription") and "error" and ("usability" or "heuristics")
+
+ACM
+
+[All: "prescription"] AND [All: "error"] AND [All: "medication"]
+
+
+
+inclusão
+
+artigos ultimos 3 anos
+estudos primários publicados em conferencias, artigos, revistas e woakshops
+
+
+exclusão
+trabalhos duplicados
+short/papers, revisões sistematicas, capítulos de livros, surveys não estejam em ingles

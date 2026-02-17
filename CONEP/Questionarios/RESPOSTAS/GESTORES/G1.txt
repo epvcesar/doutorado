@@ -1,0 +1,39 @@
+Eixo 1 – Estratégia, tomada de decisão e governança
+
+As decisões sobre a evolução do sistema são tomadas de forma colaborativa, envolvendo gestão, desenvolvimento e, em alguns momentos, design. No entanto, a decisão final costuma ficar concentrada na gestão, especialmente quando há impacto em prazo, custo ou risco.
+
+Os critérios de usabilidade e experiência do usuário são considerados, mas frequentemente entram como fatores secundários frente a restrições de cronograma e recursos.
+
+A IA tem sido vista principalmente como uma ferramenta de eficiência operacional, ajudando a automatizar processos e reduzir esforço manual.
+
+Já houve decisões baseadas em IA que não passaram por validação com usuários. Nessas situações, o gerenciamento buscou mitigar riscos por meio de monitoramento pós-implantação e ajustes corretivos.
+
+Eixo 2 – Integração da IA no ciclo de desenvolvimento
+
+Existem processos básicos de validação das funcionalidades com IA, mas eles ainda são mais técnicos do que orientados ao usuário.
+
+A IA já interferiu de forma significativa na lógica do sistema, especialmente ao automatizar decisões que antes dependiam de regras manuais. Isso trouxe ganhos de eficiência, mas também aumentou a complexidade de gestão.
+
+Há situações em que a IA pode reduzir a autonomia de profissionais humanos. O projeto tenta lidar com isso mantendo possibilidade de intervenção manual sempre que necessário.
+
+Eixo 3 – Integração Ágil + UX + IA
+
+A priorização de demandas relacionadas à usabilidade ocorre, em geral, quando há impacto direto no fluxo do projeto ou risco identificado.
+
+Existe alinhamento entre design, desenvolvimento e gestão, mas esse alinhamento depende muito de reuniões de sincronização e do esforço ativo da gestão.
+
+Os métodos ágeis facilitam a adaptação a mudanças, mas dificultam a inclusão de etapas mais aprofundadas de validação com usuários quando há pressão por entregas rápidas.
+
+Eixo 4 – Ética, riscos e resistência organizacional
+
+Já houve resistência da equipe técnica e de usuários em relação ao uso da IA, principalmente por receio de perda de controle ou erros automatizados. Essas resistências foram tratadas com comunicação e ajustes graduais.
+
+Não existe um plano formal de mitigação de riscos da IA, mas há ações reativas quando problemas são identificados.
+
+Princípios como empatia e transparência são considerados, mas ainda não estão plenamente incorporados aos processos formais de gestão.
+
+Eixo 5 – Avaliação e impacto percebido
+
+A avaliação do sucesso do sistema utiliza indicadores como cumprimento de prazo, estabilidade e redução de retrabalho. Indicadores de experiência do usuário ainda são pouco sistematizados.
+
+A IA trouxe ganhos de eficiência e escalabilidade, mas também aumentou a necessidade de controle e supervisão por parte da gestão.

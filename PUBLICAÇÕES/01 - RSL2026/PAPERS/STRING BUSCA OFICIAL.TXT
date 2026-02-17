@@ -1,0 +1,5 @@
+(agile OR "agile software development" OR scrum OR kanban OR XP)
+AND ("user-centered design" OR "human-centered design" OR UCD OR UX OR usability)
+AND (AI OR "artificial intelligence" OR "generative AI" OR LLM OR "large language model" OR "machine learning" OR "AI-assisted" OR copilot OR agent*)
+AND (healthcare OR hospital OR clinical OR EHR OR EMR OR "health information system" OR HIS OR mHealth OR telemedicine OR "digital health" OR SaMD)
+AND (tension* OR trade-off* OR conflict* OR challenge* OR risk* OR safety OR "patient safety" OR accountability OR transparency OR privacy)

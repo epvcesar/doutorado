@@ -1,0 +1,26 @@
+Eixo 1 – Integração com Ágil e práticas de UX
+
+As práticas de UX estão presentes no processo ágil, mas de forma fragmentada. Muitas vezes o design atua como suporte ao desenvolvimento, e não como parte central da tomada de decisão.
+Existe espaço para atuação contínua do design, mas ele é frequentemente limitado por prazos e pela priorização de demandas técnicas.
+As decisões de design são discutidas com o time de desenvolvimento, especialmente quando há impacto direto na interface. Em decisões mais estruturais, o envolvimento do design é menor.
+Os resultados de pesquisa com usuários são considerados, mas nem sempre são determinantes nas decisões finais do projeto.
+
+Eixo 2 – Testes com usuários, validação e sensibilidade
+Os testes com usuários acontecem quando há tempo e recursos disponíveis. Nem sempre há iteração suficiente com base nos resultados obtidos.
+Já houve casos em que soluções sugeridas pela IA precisaram ser revistas porque não consideravam o contexto emocional ou cognitivo do usuário.
+A empatia no sistema é percebida principalmente em fluxos mais críticos, mas ainda há interfaces que parecem excessivamente técnicas ou impessoais.
+
+Eixo 3 – Inteligência Artificial no processo de design
+A IA ajuda em tarefas mais operacionais, como organização de informações ou geração inicial de ideias, mas não substitui o julgamento humano no design de interação.
+Quando decisões automatizadas afetam a experiência do usuário, o time tenta ajustar o impacto por meio de mudanças na interface, mas nem sempre questiona a lógica da IA.
+A explicabilidade das decisões da IA é importante, mas ainda não é tratada como prioridade no projeto.
+
+Eixo 4 – Posicionamento do design no time e impactos organizacionais
+O design ainda é visto mais como apoio do que como área estratégica em muitas decisões.
+Nem todos no time compreendem plenamente o valor do design centrado no usuário, o que limita sua influência.
+Existe alguma abertura para contestar decisões da IA com base em UX, mas isso depende muito do contexto e da liderança do projeto.
+
+Eixo 5 – Ética, inclusão e reflexão crítica
+
+As discussões sobre ética e inclusão não fazem parte do fluxo regular de trabalho. Elas surgem quando há algum problema evidente.
+O uso da IA pode enfraquecer a escuta ativa com usuários se o time passar a confiar mais em dados e automações do que em contato direto com pessoas reais.

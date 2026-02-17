@@ -1,0 +1,61 @@
+# Arquivos e diretórios a serem ignorados
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.swp
+*~
+
+# Arquivos de backup
+*.bak
+*.old
+
+# Logs
+*.log
+
+# Dependências e node_modules (se houver projetos Node.js)
+node_modules/
+vendor/
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Arquivos de build
+build/
+dist/
+out/
+
+# Arquivos de configuração local
+.env
+.env.local
+config.local.php
+
+# Dados sensíveis
+*.sql
+*.db
+*.sqlite
+*.mdb
+
+# Arquivos grandes
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Arquivos HTML de revisão (geralmente são salvos de páginas web)
+**/USABILITY RISK MANAGEMENT/*.html
+**/REVISÃO DE LITERATURA/**/*.html
+**/USABILITY RISK MANAGEMENT/**/*
+OLD/REVISÃO DE LITERATURA/OLD/
+OLD/REVISÃO DE LITERATURA/USABILITY CHALLENGES/TÍTULOS SELECIONADOS/
+OLD/REVISÃO DE LITERATURA/USABILITY CHALLENGES/JABREF/

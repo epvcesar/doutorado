@@ -1,0 +1,24 @@
+Eixo 1 – Estratégia, tomada de decisão e governança
+As decisões sobre a evolução do sistema são tomadas com base na visão de produto, considerando necessidades dos usuários, objetivos de negócio e viabilidade técnica. Desenvolvimento e design participam ativamente dessas decisões.
+Critérios de usabilidade e experiência do usuário são considerados estratégicos, pois impactam diretamente o valor percebido do produto.
+A IA é vista tanto como elemento de inovação quanto como ferramenta de eficiência, dependendo do contexto da funcionalidade.
+Já houve decisões baseadas em IA que não passaram por validação direta com usuários, principalmente em fases iniciais. Posteriormente, essas decisões precisaram ser ajustadas.
+
+Eixo 2 – Integração da IA no ciclo de desenvolvimento
+Existem esforços para validar funcionalidades com IA, mas esses processos ainda estão em amadurecimento.
+A IA já alterou de forma significativa a lógica do produto, especialmente ao influenciar recomendações, priorizações ou fluxos automatizados.
+Há preocupação de que a IA reduza a autonomia de usuários e profissionais, por isso busca-se manter transparência e possibilidade de escolha sempre que possível.
+
+Eixo 3 – Integração Ágil + UX + IA
+Demandas relacionadas à usabilidade e experiência são priorizadas com base em impacto no usuário e no valor do produto, mas competem com demandas técnicas e estratégicas.
+Há alinhamento entre design, desenvolvimento e gestão, sustentado por refinamentos contínuos e discussões sobre roadmap.
+Os métodos ágeis facilitam a inclusão de feedbacks rápidos, mas nem sempre permitem pesquisas mais profundas com usuários no ritmo desejado.
+
+Eixo 4 – Ética, riscos e resistência organizacional
+Houve resistências ao uso da IA, especialmente relacionadas à confiança e explicabilidade. Essas resistências foram enfrentadas com comunicação e ajustes na interface.
+Ainda não há um plano formal e estruturado de mitigação de riscos da IA, mas o tema é recorrente nas discussões de produto.
+Empatia, transparência e inclusão são princípios considerados importantes, mas sua aplicação prática ainda varia conforme a maturidade da funcionalidade.
+
+Eixo 5 – Avaliação e impacto percebido
+O sucesso do produto é avaliado por meio de indicadores de uso, adoção, satisfação e feedbacks qualitativos dos usuários.
+A IA trouxe ganhos claros em automação e personalização, mas também evidenciou riscos relacionados à confiança, controle e compreensão das decisões automatizadas.

@@ -1,0 +1,50 @@
+Obrigado pelo convite, seguem as respostas da pesquisa.
+
+Eixo 1 – Papel do usuário e integração com métodos ágeis
+- Como você entende o papel do usuário final no desenvolvimento do sistema que você trabalha atualmente?
+R - O usuário final é fundamental para identificar falhas que não aparecem em testes técnicos. Muitos problemas de uso só ficam claros quando o sistema é utilizado em situações reais, fora do ambiente controlado.
+
+- Em que momentos do ciclo ágil (ex: planning, backlog, review) os feedbacks dos usuários são considerados?
+R- Os feedbacks dos usuários costumam ser considerados principalmente após a entrega, quando surgem relatos de erro, confusão ou uso inesperado. Durante a sprint, o contato com o usuário é limitado.
+
+- Você acredita que os feedbacks dos usuários impactam diretamente nas decisões técnicas? Por quê? Já aconteceu de isso não ocorrer?
+R - Os feedbacks impactam decisões técnicas quando evidenciam riscos de erro, falhas de entendimento ou impacto direto na operação. Em alguns casos, porém, eles são tratados apenas como ajustes menores.
+
+- Você considera que o modelo atual de sprint favorece a escuta e o envolvimento do usuário? Por quê?
+R - O modelo de sprint ajuda na organização dos testes, mas nem sempre favorece a escuta do usuário. A validação costuma acontecer tarde, quando o custo de correção já é maior.
+
+- Na sua visão, quais são os maiores desafios para integrar práticas de design
+centrado no usuário em um ambiente ágil com IA?
+R - Integrar práticas de design centrado no usuário em um ambiente ágil com IA é desafiador porque muitos comportamentos da IA são difíceis de prever e testar apenas com cenários planejados.
+
+
+Eixo 2 – Prática técnica, dados e decisões automatizadas
+- Como o time técnico lida com requisitos não-funcionais, como usabilidade, acessibilidade ou segurança do paciente?
+R - Requisitos não funcionais como usabilidade e acessibilidade são percebidos como críticos para a qualidade, mas ainda recebem menos atenção do que testes funcionais automatizados.
+
+- Já aconteceu de o time desenvolver algo baseado em dados (ex: logs, padrões de uso, algoritmos), mas que não foi validado com usuários reais? Como foi isso?
+R - Já houve desenvolvimento baseado em dados e métricas sem validação com usuários, o que resultou em funcionalidades tecnicamente corretas, mas que induziam a erros de uso.
+
+- Como o time documenta ou registra os aprendizados sobre o comportamento da IA?
+R - Os aprendizados sobre o comportamento da IA são registrados principalmente a partir de incidentes, falhas ou comportamentos inesperados observados em produção, mas essa documentação ainda é dispersa.
+
+Eixo 3 – Inteligência Artificial e autonomia
+
+- Você já presenciou decisões automatizadas (via IA) que contrariavam o contexto real de uso? Como o time reagiu?
+R- Já presenciei decisões automatizadas da IA que passaram nos testes técnicos, mas falharam no contexto real de uso, especialmente por falta de sensibilidade ao ambiente do usuário.
+
+- Você acredita que a presença de IA no sistema influencia a autonomia ou a rotina da equipe técnica? De que forma?
+R - A presença da IA influencia a rotina do time de testes ao exigir monitoramento contínuo e criação de novos cenários de validação, muitos deles baseados em exceções.
+
+- Você vê algum risco de a IA enfraquecer o papel do time no desenvolvimento?
+R - Existe o risco de a IA enfraquecer o papel do time se os testes se limitarem a verificar se “o algoritmo funciona”, e não se o resultado é adequado para quem usa o sistema.
+
+Eixo 4 – Colaboração com design e governança ética
+- Como você percebe a relação entre os papéis de design e desenvolvimento no time? Há compartilhamento de decisões?
+R - A colaboração com design ocorre principalmente quando são identificados problemas de usabilidade ou risco de erro do usuário. Nesses momentos, o diálogo é essencial para ajustes.
+
+- Há espaço no seu time para discutir impactos éticos da tecnologia que está sendo desenvolvida?
+R - Há pouco espaço estruturado para discutir impactos éticos, mas essas discussões surgem quando falhas da IA podem gerar consequências reais para pessoas.
+
+- Você acredita que a equipe tem voz nas decisões automatizadas propostas por IA?
+R - A equipe técnica tem voz para questionar decisões automatizadas quando há risco identificado em testes, mas nem sempre essas preocupações são priorizadas frente a prazos e entregas.
